@@ -1,0 +1,14 @@
+# Datasets
+skin-cancer-mnist-ham10000/*
+*.csv
+
+# Python files
+fourth.py
+path_check.py
+third.py
+
+# Model files
+*.h5
+__pycache__/
+*.pyc
+.env
